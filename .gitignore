@@ -1,0 +1,15 @@
+# your own data: never commit these
+library.db
+categories.txt
+videos/
+*.zip
+reelshelf-backup-*.json
+reelshelf.csv
+
+# python
+__pycache__/
+.venv/
+*.pyc
+
+# secrets
+.env
